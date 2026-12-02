@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nabor Market - La App Comunitaria de Ventas de Garaje en tu Vecindario</title>
+    <!-- Logo en la Pestaña del Navegador (Favicon) -->
+    <link rel="icon" type="image/png" href="nabor_logo.png">
+    
     <style>
         :root {
             --primary-color: #2E7D32;
@@ -30,7 +33,7 @@
         .navbar {
             background-color: var(--card-bg);
             border-bottom: 1px solid var(--border-color);
-            padding: 16px 24px;
+            padding: 12px 24px;
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -40,13 +43,19 @@
         }
 
         .navbar-brand {
-            font-size: 22px;
+            font-size: 20px;
             font-weight: 800;
-            color: var(--primary-color);
+            color: #07B09D;
             text-decoration: none;
             display: flex;
             align-items: center;
-            gap: 8px;
+            gap: 10px;
+        }
+
+        .brand-logo-img {
+            height: 38px;
+            width: auto;
+            object-fit: contain;
         }
 
         .navbar-links {
@@ -83,7 +92,7 @@
         }
 
         .hero h1 span {
-            color: var(--primary-color);
+            color: #07B09D;
         }
 
         .hero p {
@@ -119,198 +128,4 @@
 
         .btn-store:hover {
             transform: translateY(-2px);
-            background-color: #222222;
-        }
-
-        /* Cuadrícula de Características */
-        .features-grid {
-            max-width: 1000px;
-            margin: 40px auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 24px;
-            padding: 0 20px;
-        }
-
-        .feature-card {
-            background-color: var(--card-bg);
-            border-radius: 16px;
-            padding: 28px 24px;
-            border: 1px solid var(--border-color);
-            box-shadow: 0 4px 16px rgba(0,0,0,0.04);
-            text-align: left;
-            transition: transform 0.2s ease;
-        }
-
-        .feature-card:hover {
-            transform: translateY(-4px);
-        }
-
-        .feature-icon {
-            font-size: 36px;
-            margin-bottom: 12px;
-            display: inline-block;
-        }
-
-        .feature-card h3 {
-            font-size: 18px;
-            font-weight: 800;
-            color: var(--text-color);
-            margin: 0 0 8px 0;
-        }
-
-        .feature-card p {
-            font-size: 14px;
-            color: var(--subtext-color);
-            margin: 0;
-        }
-
-        /* Banner Nabor Premium */
-        .premium-banner {
-            max-width: 960px;
-            margin: 40px auto;
-            background: linear-gradient(135deg, #111111 0%, #222222 100%);
-            border: 2px solid var(--gold-color);
-            border-radius: 20px;
-            padding: 32px 28px;
-            color: #FFFFFF;
-            text-align: center;
-            box-shadow: 0 8px 24px rgba(212, 175, 55, 0.2);
-        }
-
-        .premium-banner h2 {
-            color: var(--gold-color);
-            font-size: 26px;
-            font-weight: 800;
-            margin: 0 0 10px 0;
-        }
-
-        .premium-banner p {
-            font-size: 15px;
-            color: #CCCCCC;
-            max-width: 600px;
-            margin: 0 auto;
-        }
-
-        /* Footer */
-        .footer {
-            background-color: var(--card-bg);
-            border-top: 1px solid var(--border-color);
-            padding: 32px 20px;
-            text-align: center;
-            margin-top: 60px;
-        }
-
-        .footer-links {
-            display: flex;
-            justify-content: center;
-            gap: 24px;
-            margin-bottom: 16px;
-        }
-
-        .footer-links a {
-            color: var(--primary-color);
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 14px;
-        }
-
-        .footer-links a:hover {
-            text-decoration: underline;
-        }
-
-        .copyright {
-            font-size: 13px;
-            color: var(--subtext-color);
-        }
-
-        @media (max-width: 600px) {
-            .hero h1 {
-                font-size: 30px;
-            }
-            .hero p {
-                font-size: 15px;
-            }
-            .navbar-links {
-                gap: 12px;
-            }
-        }
-    </style>
-</head>
-<body>
-
-    <!-- Navegación -->
-    <nav class="navbar">
-        <a href="index.html" class="navbar-brand">
-            🏡 Nabor Market
-        </a>
-        <div class="navbar-links">
-            <a href="terms.html">Términos</a>
-            <a href="policy.html">Privacidad</a>
-            <a href="mailto:support@nabor-market.com">Soporte</a>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="hero">
-        <h1>Conecta, Compra y Vende en las <span>Ventas de Garaje</span> de tu Barrio</h1>
-        <p>Nabor Market es la aplicación móvil comunitaria para descubrir ventas de garaje y artículos de segunda mano cerca de ti en tiempo real.</p>
-
-        <div class="cta-buttons">
-            <a href="#" class="btn-store">
-                📱 Descargar para Android
-            </a>
-            <a href="#" class="btn-store">
-                🍎 Descargar para iOS
-            </a>
-        </div>
-    </section>
-
-    <!-- Cuadrícula de Funciones Principales -->
-    <section class="features-grid">
-        <div class="feature-card">
-            <div class="feature-icon">🗺️</div>
-            <h3>Mapa GPS en Tiempo Real</h3>
-            <p>Explora tu vecindario con el radar GPS y localiza ventas de garaje activas a pocos minutos de tu casa.</p>
-        </div>
-
-        <div class="feature-card">
-            <div class="feature-icon">🏪</div>
-            <h3>Publica tu Garaje en Minutos</h3>
-            <p>Sube fotografías, configura el horario de apertura y comparte tu venta con todos tus vecinos.</p>
-        </div>
-
-        <div class="feature-card">
-            <div class="feature-icon">💬</div>
-            <h3>Chat Directo Vecinal</h3>
-            <p>Haz preguntas sobre artículos, consulta precios o acuerda tu visita de forma rápida y segura.</p>
-        </div>
-
-        <div class="feature-card">
-            <div class="feature-icon">🛡️</div>
-            <h3>Comunidad Segura y Moderada</h3>
-            <p>Sistema de calificaciones, reportes en menos de 24h y moderación con IA para compras tranquilas.</p>
-        </div>
-    </section>
-
-    <!-- Banner Nabor Premium -->
-    <section class="premium-banner">
-        <h2>👑 Descubre Nabor Premium</h2>
-        <p>Destaca tus ventas con la Insignia Verificada, posicionamiento prioritario en el Mapa GPS, estadísticas avanzadas de visitantes y radio de búsqueda extendido por $4.99 USD/mes.</p>
-    </section>
-
-    <!-- Pie de Página -->
-    <footer class="footer">
-        <div class="footer-links">
-            <a href="terms.html">Términos y Condiciones</a>
-            <a href="policy.html">Política de Privacidad</a>
-            <a href="mailto:support@nabor-market.com">Contacto de Soporte</a>
-            <a href="mailto:legal@nabor-market.com">Contacto Legal</a>
-        </div>
-        <div class="copyright">
-            © 2026 ApexByte / Nabor Market. Todos los derechos reservados.
-        </div>
-    </footer>
-
-</body>
-</html>
+            background
