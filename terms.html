@@ -3,45 +3,159 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Términos y Condiciones - Nabor Market</title>
+    <title>Términos y Condiciones de Uso - Nabor Market</title>
     <style>
+        :root {
+            --primary-color: #2E7D32;
+            --primary-hover: #1B5E20;
+            --bg-color: #F4F6F8;
+            --card-bg: #FFFFFF;
+            --text-color: #212121;
+            --subtext-color: #616161;
+            --border-color: #E0E0E0;
+        }
+
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
             line-height: 1.6;
-            color: #333;
+            margin: 0;
+            padding: 20px 12px;
+        }
+
+        .container {
             max-width: 800px;
             margin: 0 auto;
-            padding: 20px;
-            background-color: #f9f9f9;
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            padding: 32px 24px;
+            border: 1px solid var(--border-color);
         }
-        .container {
-            background: #fff;
-            padding: 40px;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+
+        .header {
+            text-align: center;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 20px;
+            margin-bottom: 28px;
         }
-        h1 { color: #00897B; border-bottom: 2px solid #00897B; padding-bottom: 10px; }
-        h2 { color: #00796B; margin-top: 30px; }
-        p, li { margin-bottom: 15px; }
-        ul { padding-left: 20px; }
-        .footer { text-align: center; margin-top: 40px; font-size: 0.9em; color: #666; }
+
+        .header h1 {
+            color: var(--primary-color);
+            margin: 0 0 8px 0;
+            font-size: 28px;
+            font-weight: 800;
+        }
+
+        .last-updated {
+            font-size: 14px;
+            color: var(--subtext-color);
+            font-weight: 500;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 18px;
+            margin-top: 28px;
+            margin-bottom: 12px;
+            border-left: 4px solid var(--primary-color);
+            padding-left: 10px;
+        }
+
+        p, li {
+            font-size: 15px;
+            color: #333333;
+            margin-bottom: 12px;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-bottom: 16px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        strong {
+            color: #111111;
+        }
+
+        a {
+            color: var(--primary-color);
+            font-weight: 600;
+            text-decoration: underline;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: var(--primary-hover);
+        }
+
+        .contact-box {
+            background-color: #F1F8E9;
+            border: 1px solid #C8E6C9;
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin-top: 24px;
+        }
+
+        .contact-box p {
+            margin: 6px 0;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 36px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            font-size: 13px;
+            color: var(--subtext-color);
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 12px 8px;
+            }
+            .container {
+                padding: 20px 16px;
+            }
+            .header h1 {
+                font-size: 22px;
+            }
+        }
     </style>
 </head>
 <body>
+
     <div class="container">
-        <h1>Términos y Condiciones de Uso</h1>
-        <p><strong>Última actualización:</strong> 10 de noviembre de 2026</p>
-        
-        <p>Bienvenido a <strong>Nabor Market</strong>, una plataforma operada por <strong>ApexByte</strong> ("nosotros", "nuestro" o "la Compañía"). Al descargar, acceder o utilizar la aplicación móvil Nabor Market (en adelante, "la Aplicación"), aceptas cumplir y quedar sujeto a los presentes Términos y Condiciones de Uso. Si no estás de acuerdo con estos términos, no debes utilizar la Aplicación.</p>
+        <div class="header">
+            <h1>Términos y Condiciones de Uso</h1>
+            <div class="last-updated">Última actualización: 1 de diciembre de 2026</div>
+        </div>
+
+        <p>Bienvenido a <strong>Nabor Market</strong>, una plataforma operada por <strong>ApexByte</strong> ("nosotros", "nuestro" o "la Compañía"). Al descargar, acceder o utilizar la aplicación móvil Nabor Market o sus canales y páginas asociadas (en adelante, "la Aplicación" o "el Servicio"), aceptas cumplir y quedar sujeto a los presentes Términos y Condiciones de Uso. Si no estás de acuerdo con estos términos, no debes utilizar el Servicio.</p>
+
+        <h2>Elegibilidad y Edad Mínima</h2>
+        <p>El Servicio está destinado exclusivamente a personas mayores de 18 años (o mayores de 13 años con el consentimiento expreso de su padre, madre o tutor legal, conforme a la legislación local aplicable). Al utilizar la Aplicación, declaras que cumples con este requisito y que la información proporcionada al registrarte es veraz y actualizada.</p>
 
         <h2>1. Descripción del Servicio</h2>
-        <p>Nabor Market es una plataforma comunitaria y tecnológica diseñada para conectar usuarios locales mediante la publicación, visualización y localización de ventas de garaje y artículos de segunda mano. Actuamos exclusivamente como un intermediario tecnológico y no participamos directamente en las negociaciones o transacciones presenciales entre usuarios.</p>
+        <p>Nabor Market es una plataforma comunitaria y tecnológica diseñada para conectar usuarios locales mediante la publicación, visualización y localización de ventas de garaje y artículos de segunda mano. Actuamos exclusivamente como un intermediario tecnológico y no participamos directamente en las negociaciones, acuerdos ni transacciones presenciales entre usuarios.</p>
 
-        <h2>2. Contenido Generado por el Usuario (UGC)</h2>
-        <p>Al subir información, imágenes, descripciones o ubicaciones a la Aplicación, garantizas que eres el propietario legítimo de dicho contenido o que cuentas con los permisos necesarios para su publicación. Nos reservamos el derecho de monitorear, revisar, rechazar o eliminar cualquier publicación que viole estos Términos o que consideremos inapropiada, a nuestra sola discreción y sin previo aviso.</p>
+        <h2>2. Suscripción Premium, Pagos y Cancelaciones (Stripe)</h2>
+        <p>Ciertas funciones o beneficios de suscripción Premium dentro de Nabor Market se ofrecen mediante un pago recurrente mensual de $4.99 USD al mes, procesado de forma segura a través de Stripe.</p>
+        <ul>
+            <li><strong>Autorización de cobro:</strong> Al suscribirte al plan Premium de $4.99 USD/mes, autorizas el cargo mensual recurrente correspondiente hasta que canceles tu suscripción.</li>
+            <li><strong>Política de no reembolso:</strong> Todos los pagos realizados por la suscripción mensual son no reembolsables (salvo en los supuestos excepcionales en que la ley aplicable exija lo contrario).</li>
+            <li><strong>Cancelación y vigencia del ciclo pagado:</strong> Puedes cancelar tu suscripción en cualquier momento desde la configuración de tu cuenta o del canal/tienda correspondiente (o solicitando asistencia a <a href="mailto:support@nabor-market.com?subject=Suscripcion%20Premium%20-%20Nabor">support@nabor-market.com</a>). Al cancelar, se detendrán los cargos en ciclos futuros y podrás seguir disfrutando de los beneficios Premium hasta que concluya el mes vigente correspondiente al pago de $4.99 USD ya realizado.</li>
+        </ul>
 
-        <h2>3. Artículos Prohibidos y Restringidos</h2>
-        <p>Está <strong>estrictamente prohibido</strong> publicar, vender, ofrecer o promocionar cualquiera de los siguientes artículos dentro de Nabor Market:</p>
+        <h2>3. Contenido Generado por el Usuario (UGC)</h2>
+        <p>Al subir información, imágenes, descripciones o ubicaciones a la Aplicación, garantizas que eres el propietario legítimo de dicho contenido o que cuentas con los permisos y autorizaciones necesarios para su publicación. Nos reservamos el derecho de monitorear, revisar, rechazar, ocultar o eliminar cualquier publicación que viole estos Términos o que consideremos inapropiada, a nuestra sola discreción y sin previo aviso.</p>
+
+        <h2>4. Artículos Prohibidos y Restringidos</h2>
+        <p>Está estrictamente prohibido publicar, vender, ofrecer o promocionar cualquiera de los siguientes artículos dentro de Nabor Market:</p>
         <ul>
             <li><strong>Armas y Explosivos:</strong> Armas de fuego, piezas de armas, municiones, armas de aire comprimido (airsoft, bb guns), cuchillos tácticos o explosivos.</li>
             <li><strong>Drogas y Sustancias Controladas:</strong> Drogas ilícitas, medicamentos con o sin receta médica o parafernalia de drogas.</li>
@@ -52,7 +166,7 @@
         </ul>
         <p>El incumplimiento de esta norma dará lugar a la eliminación inmediata de la publicación y a la suspensión definitiva de la cuenta del usuario.</p>
 
-        <h2>4. Sistema de Reporte y Moderación (Respuesta en < 24 Horas)</h2>
+        <h2>5. Sistema de Reporte y Moderación (Respuesta en &lt; 24 Horas)</h2>
         <p>Nabor Market ofrece herramientas en la Aplicación para denunciar publicaciones o comportamientos inapropiados:</p>
         <ul>
             <li><strong>Botón de Reporte:</strong> Cada publicación cuenta con un mecanismo visible para reportar contenido prohibido o sospechoso.</li>
@@ -60,23 +174,22 @@
             <li><strong>Bloqueo de Usuarios:</strong> La Aplicación permite a los usuarios bloquear a otros perfiles para evitar cualquier interacción futura.</li>
         </ul>
 
-        <h2>5. Transacciones Presenciales y Exención de Responsabilidad</h2>
-        <p>Las entregas de artículos, encuentros y transacciones se realizan directamente entre usuarios bajo su propio riesgo. Nabor Market y ApexByte no asumen responsabilidad por disputas, pérdidas financieras, estafas, artículos defectuosos o daños personales derivados de dichos encuentros.</p>
+        <h2>6. Transacciones Presenciales y Exención de Responsabilidad</h2>
+        <p>Las entregas de artículos, encuentros y transacciones se realizan directamente entre usuarios bajo su propio riesgo. Nabor Market y ApexByte no asumen responsabilidad por disputas, pérdidas financieras, estafas, artículos defectuosos o daños personales derivados de dichos encuentros, de forma independiente a la suscripción Premium.</p>
 
-        <h2>6. Cancelación de Cuentas</h2>
-        <p>Podemos suspender o cancelar tu acceso a la Aplicación de forma inmediata, sin previo aviso ni responsabilidad, por cualquier motivo, incluyendo el incumplimiento de estos Términos.</p>
+        <h2>7. Cancelación de Cuentas</h2>
+        <p>Podemos suspender o cancelar tu acceso a la Aplicación de forma inmediata, sin previo aviso ni responsabilidad, por cualquier motivo, incluyendo el incumplimiento de estos Términos o de nuestras políticas de seguridad.</p>
 
-        <h2>7. Contacto</h2>
-       <p>
-    <strong>Contacto Legal:</strong> 
-    <a href="mailto:legal@nabor-market.com?subject=Consulta%20Terminos%20y%20Condiciones%20-%20Nabor" style="color: #2E7D32; font-weight: bold; text-decoration: underline;">
-        legal@nabor-market.com
-    </a>
-</p>
+        <h2>8. Contacto y Soporte</h2>
+        <div class="contact-box">
+            <p><strong>Soporte General / Suscripciones:</strong> <a href="mailto:support@nabor-market.com?subject=Soporte%20General%20-%20Nabor">support@nabor-market.com</a></p>
+            <p><strong>Contacto Legal:</strong> <a href="mailto:legal@nabor-market.com?subject=Consulta%20Legal%20-%20Nabor">legal@nabor-market.com</a></p>
+        </div>
 
         <div class="footer">
-            <p>&copy; 2026 ApexByte / Nabor Market. Todos los derechos reservados. | <a href="index.html">Política de Privacidad</a></p>
+            © 2026 ApexByte / Nabor Market. Todos los derechos reservados. | <a href="policy.html">Política de Privacidad</a>
         </div>
     </div>
+
 </body>
 </html>
