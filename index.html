@@ -3,36 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nabor Market - Tu Mercado Local</title>
+    <title>Nabor Market - La App Comunitaria de Ventas de Garaje en tu Vecindario</title>
     <style>
         :root {
-            --primary: #6200EE;
-            --primary-dark: #3700B3;
-            --accent: #03DAC5;
-            --dark: #000000;
-            --light: #FFFFFF;
-            --bg-gray: #F8F9FA;
-            --text-gray: #555555;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            --primary-color: #2E7D32;
+            --primary-dark: #1B5E20;
+            --secondary-color: #07B09D;
+            --gold-color: #D4AF37;
+            --bg-color: #F8F9FA;
+            --card-bg: #FFFFFF;
+            --text-color: #1A1A1A;
+            --subtext-color: #616161;
+            --border-color: #E0E0E0;
         }
 
         body {
-            background-color: var(--bg-gray);
-            color: var(--dark);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
             line-height: 1.6;
         }
 
-        /* Header / Navbar */
-        header {
-            background-color: var(--light);
-            border-bottom: 1px solid #E0E0E0;
-            padding: 1rem 2rem;
+        /* Navegación */
+        .navbar {
+            background-color: var(--card-bg);
+            border-bottom: 1px solid var(--border-color);
+            padding: 16px 24px;
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -41,192 +39,276 @@
             z-index: 100;
         }
 
-        .logo-container {
+        .navbar-brand {
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--primary-color);
+            text-decoration: none;
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 8px;
         }
 
-        .logo-badge {
-            background-color: var(--primary);
-            color: var(--light);
-            width: 40px;
-            height: 40px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 8px;
-            font-weight: bold;
-            font-size: 1.2rem;
-        }
-
-        .logo-text {
-            font-size: 1.3rem;
-            font-weight: bold;
-            color: var(--primary-dark);
-        }
-
-        .nav-links {
+        .navbar-links {
             display: flex;
             gap: 20px;
         }
 
-        .nav-links a {
+        .navbar-links a {
             text-decoration: none;
-            color: var(--text-gray);
-            font-weight: 500;
-            transition: color 0.3s;
+            color: var(--subtext-color);
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.2s ease;
         }
 
-        .nav-links a:hover {
-            color: var(--primary);
+        .navbar-links a:hover {
+            color: var(--primary-color);
         }
 
         /* Hero Section */
         .hero {
-            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-            color: var(--light);
+            max-width: 900px;
+            margin: 40px auto 20px auto;
             text-align: center;
-            padding: 6rem 2rem;
+            padding: 0 20px;
         }
 
         .hero h1 {
-            font-size: 3rem;
-            margin-bottom: 1.5rem;
-            font-weight: 700;
+            font-size: 42px;
+            font-weight: 900;
+            color: var(--text-color);
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+
+        .hero h1 span {
+            color: var(--primary-color);
         }
 
         .hero p {
-            font-size: 1.25rem;
-            max-width: 700px;
-            margin: 0 auto 2.5rem auto;
-            opacity: 0.9;
+            font-size: 18px;
+            color: var(--subtext-color);
+            max-width: 650px;
+            margin: 0 auto 32px auto;
         }
 
-        .cta-button {
-            background-color: var(--accent);
-            color: var(--dark);
-            padding: 0.85rem 2rem;
-            border-radius: 30px;
+        /* Botones de Descarga */
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .btn-store {
+            background-color: #000000;
+            color: #FFFFFF;
+            padding: 14px 28px;
+            border-radius: 12px;
             text-decoration: none;
-            font-weight: bold;
-            font-size: 1rem;
-            box-shadow: 0 4px 15px rgba(3, 218, 197, 0.4);
-            transition: transform 0.2s, background-color 0.2s;
-            display: inline-block;
+            font-weight: 700;
+            font-size: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            transition: transform 0.2s ease, background-color 0.2s ease;
         }
 
-        .cta-button:hover {
+        .btn-store:hover {
             transform: translateY(-2px);
-            background-color: #018786;
-            color: var(--light);
+            background-color: #222222;
         }
 
-        /* Features Section */
-        .features {
-            max-width: 1100px;
-            margin: 4rem auto;
-            padding: 0 2rem;
+        /* Cuadrícula de Características */
+        .features-grid {
+            max-width: 1000px;
+            margin: 40px auto;
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            padding: 0 20px;
         }
 
         .feature-card {
-            background: var(--light);
-            padding: 2.5rem;
-            border-radius: 12px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-            border-top: 4px solid var(--primary);
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            padding: 28px 24px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+            text-align: left;
+            transition: transform 0.2s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .feature-icon {
+            font-size: 36px;
+            margin-bottom: 12px;
+            display: inline-block;
         }
 
         .feature-card h3 {
-            color: var(--primary-dark);
-            margin-bottom: 1rem;
-            font-size: 1.4rem;
+            font-size: 18px;
+            font-weight: 800;
+            color: var(--text-color);
+            margin: 0 0 8px 0;
         }
 
         .feature-card p {
-            color: var(--text-gray);
+            font-size: 14px;
+            color: var(--subtext-color);
+            margin: 0;
+        }
+
+        /* Banner Nabor Premium */
+        .premium-banner {
+            max-width: 960px;
+            margin: 40px auto;
+            background: linear-gradient(135deg, #111111 0%, #222222 100%);
+            border: 2px solid var(--gold-color);
+            border-radius: 20px;
+            padding: 32px 28px;
+            color: #FFFFFF;
+            text-align: center;
+            box-shadow: 0 8px 24px rgba(212, 175, 55, 0.2);
+        }
+
+        .premium-banner h2 {
+            color: var(--gold-color);
+            font-size: 26px;
+            font-weight: 800;
+            margin: 0 0 10px 0;
+        }
+
+        .premium-banner p {
+            font-size: 15px;
+            color: #CCCCCC;
+            max-width: 600px;
+            margin: 0 auto;
         }
 
         /* Footer */
-        footer {
-            background-color: var(--dark);
-            color: var(--light);
+        .footer {
+            background-color: var(--card-bg);
+            border-top: 1px solid var(--border-color);
+            padding: 32px 20px;
             text-align: center;
-            padding: 3rem 2rem;
-            margin-top: 4rem;
-        }
-
-        footer p {
-            margin-bottom: 1rem;
-            font-size: 0.95rem;
-            opacity: 0.8;
+            margin-top: 60px;
         }
 
         .footer-links {
             display: flex;
             justify-content: center;
-            gap: 20px;
-            margin-top: 1rem;
+            gap: 24px;
+            margin-bottom: 16px;
         }
 
         .footer-links a {
-            color: var(--accent);
+            color: var(--primary-color);
             text-decoration: none;
-            font-size: 0.9rem;
+            font-weight: 600;
+            font-size: 14px;
         }
 
         .footer-links a:hover {
             text-decoration: underline;
         }
+
+        .copyright {
+            font-size: 13px;
+            color: var(--subtext-color);
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 30px;
+            }
+            .hero p {
+                font-size: 15px;
+            }
+            .navbar-links {
+                gap: 12px;
+            }
+        }
     </style>
 </head>
 <body>
 
-    <!-- Header -->
-    <header>
-        <div class="logo-container">
-            <div class="logo-badge">N</div>
-            <div class="logo-text">Nabor Market</div>
-        </div>
-        <div class="nav-links">
-            <a href="policy.html">Privacidad</a>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <a href="index.html" class="navbar-brand">
+            🏡 Nabor Market
+        </a>
+        <div class="navbar-links">
             <a href="terms.html">Términos</a>
+            <a href="policy.html">Privacidad</a>
+            <a href="mailto:support@nabor-market.com">Soporte</a>
         </div>
-    </header>
+    </nav>
 
     <!-- Hero Section -->
     <section class="hero">
-        <h1>Conecta con tu comunidad local</h1>
-        <p>Descubre productos, servicios y comercios cerca de ti en una plataforma rápida, segura y diseñada para impulsar el comercio local.</p>
-        <a href="#download" class="cta-button">Próximamente Disponible</a>
-    </section>
+        <h1>Conecta, Compra y Vende en las <span>Ventas de Garaje</span> de tu Barrio</h1>
+        <p>Nabor Market es la aplicación móvil comunitaria para descubrir ventas de garaje y artículos de segunda mano cerca de ti en tiempo real.</p>
 
-    <!-- Features Section -->
-    <section class="features">
-        <div class="feature-card">
-            <h3>📍 Geolocalización Inteligente</h3>
-            <p>Encuentra los mejores establecimientos y servicios utilizando mapas interactivos integrados directamente en tu zona.</p>
-        </div>
-        <div class="feature-card">
-            <h3>🛍️ Comercio Cercano</h3>
-            <p>Apoya a los negocios de tu localidad conectando de manera directa y transparente con los emprendedores.</p>
-        </div>
-        <div class="feature-card">
-            <h3>🔒 Seguro y Confiable</h3>
-            <p>Diseñado bajo estrictos estándares de protección de datos y autenticación segura para brindarte tranquilidad.</p>
+        <div class="cta-buttons">
+            <a href="#" class="btn-store">
+                📱 Descargar para Android
+            </a>
+            <a href="#" class="btn-store">
+                🍎 Descargar para iOS
+            </a>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 ApexByte. Todos los derechos reservados.</p>
+    <!-- Cuadrícula de Funciones Principales -->
+    <section class="features-grid">
+        <div class="feature-card">
+            <div class="feature-icon">🗺️</div>
+            <h3>Mapa GPS en Tiempo Real</h3>
+            <p>Explora tu vecindario con el radar GPS y localiza ventas de garaje activas a pocos minutos de tu casa.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">🏪</div>
+            <h3>Publica tu Garaje en Minutos</h3>
+            <p>Sube fotografías, configura el horario de apertura y comparte tu venta con todos tus vecinos.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">💬</div>
+            <h3>Chat Directo Vecinal</h3>
+            <p>Haz preguntas sobre artículos, consulta precios o acuerda tu visita de forma rápida y segura.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">🛡️</div>
+            <h3>Comunidad Segura y Moderada</h3>
+            <p>Sistema de calificaciones, reportes en menos de 24h y moderación con IA para compras tranquilas.</p>
+        </div>
+    </section>
+
+    <!-- Banner Nabor Premium -->
+    <section class="premium-banner">
+        <h2>👑 Descubre Nabor Premium</h2>
+        <p>Destaca tus ventas con la Insignia Verificada, posicionamiento prioritario en el Mapa GPS, estadísticas avanzadas de visitantes y radio de búsqueda extendido por $4.99 USD/mes.</p>
+    </section>
+
+    <!-- Pie de Página -->
+    <footer class="footer">
         <div class="footer-links">
+            <a href="terms.html">Términos y Condiciones</a>
             <a href="policy.html">Política de Privacidad</a>
-            <span>|</span>
-            <a href="terms.html">Términos y Condiciones de Servicio</a>
+            <a href="mailto:support@nabor-market.com">Contacto de Soporte</a>
+            <a href="mailto:legal@nabor-market.com">Contacto Legal</a>
+        </div>
+        <div class="copyright">
+            © 2026 ApexByte / Nabor Market. Todos los derechos reservados.
         </div>
     </footer>
 
