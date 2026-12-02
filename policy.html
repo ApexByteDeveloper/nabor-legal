@@ -5,87 +5,189 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Política de Privacidad - Nabor Market</title>
     <style>
+        :root {
+            --primary-color: #2E7D32;
+            --primary-hover: #1B5E20;
+            --bg-color: #F4F6F8;
+            --card-bg: #FFFFFF;
+            --text-color: #212121;
+            --subtext-color: #616161;
+            --border-color: #E0E0E0;
+        }
+
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
             line-height: 1.6;
-            color: #333;
+            margin: 0;
+            padding: 20px 12px;
+        }
+
+        .container {
             max-width: 800px;
             margin: 0 auto;
-            padding: 20px;
-            background-color: #f9f9f9;
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            padding: 32px 24px;
+            border: 1px solid var(--border-color);
         }
-        .container {
-            background: #fff;
-            padding: 40px;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+
+        .header {
+            text-align: center;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 20px;
+            margin-bottom: 28px;
         }
-        h1 { color: #00897B; border-bottom: 2px solid #00897B; padding-bottom: 10px; }
-        h2 { color: #00796B; margin-top: 30px; }
-        p, li { margin-bottom: 15px; }
-        ul { padding-left: 20px; }
-        .footer { text-align: center; margin-top: 40px; font-size: 0.9em; color: #666; }
+
+        .header h1 {
+            color: var(--primary-color);
+            margin: 0 0 8px 0;
+            font-size: 28px;
+            font-weight: 800;
+        }
+
+        .last-updated {
+            font-size: 14px;
+            color: var(--subtext-color);
+            font-weight: 500;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 18px;
+            margin-top: 28px;
+            margin-bottom: 12px;
+            border-left: 4px solid var(--primary-color);
+            padding-left: 10px;
+        }
+
+        p, li {
+            font-size: 15px;
+            color: #333333;
+            margin-bottom: 12px;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-bottom: 16px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        strong {
+            color: #111111;
+        }
+
+        a {
+            color: var(--primary-color);
+            font-weight: 600;
+            text-decoration: underline;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: var(--primary-hover);
+        }
+
+        .contact-box {
+            background-color: #F1F8E9;
+            border: 1px solid #C8E6C9;
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin-top: 24px;
+        }
+
+        .contact-box p {
+            margin: 6px 0;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 36px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            font-size: 13px;
+            color: var(--subtext-color);
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 12px 8px;
+            }
+            .container {
+                padding: 20px 16px;
+            }
+            .header h1 {
+                font-size: 22px;
+            }
+        }
     </style>
 </head>
 <body>
+
     <div class="container">
-        <h1>Política de Privacidad</h1>
-        <p><strong>Última actualización:</strong> 10 de noviembre de 2026</p>
-        
-        <p>En <strong>Nabor Market</strong>, una plataforma operada por <strong>ApexByte</strong> ("nosotros", "nuestro" o "la Compañía"), respetamos tu privacidad y nos comprometemos a proteger la información personal que compartes con nosotros. Esta Política de Privacidad explica cómo recopilamos, usamos, divulgamos y protegemos tus datos cuando utilizas nuestra aplicación móvil.</p>
+        <div class="header">
+            <h1>Política de Privacidad</h1>
+            <div class="last-updated">Última actualización: 1 de diciembre de 2026</div>
+        </div>
+
+        <p>En <strong>Nabor Market</strong>, una plataforma operada por <strong>ApexByte</strong> ("nosotros", "nuestro" o "la Compañía"), respetamos tu privacidad y nos comprometemos a proteger la información personal que compartes con nosotros. Esta Política de Privacidad explica cómo recopilamos, usamos, divulgamos y protegemos tus datos cuando utilizas nuestra aplicación móvil y servicios asociados.</p>
 
         <h2>1. Información que Recopilamos</h2>
         <ul>
             <li><strong>Datos de Cuenta:</strong> Nombre completo, dirección de correo electrónico y foto de perfil al registrarte o iniciar sesión (mediante Google Sign-In o correo electrónico).</li>
-            <li><strong>Ubicación GPS Precisa:</strong> Recopilamos datos de localización exacta para mostrarte ventas de garaje y productos disponibles en tu vecindario en tiempo real.</li>
+            <li><strong>Ubicación GPS Precisa:</strong> Recopilamos datos de localización exacta (con tu permiso) para mostrarte ventas de garaje y productos disponibles en tu vecindario en tiempo real.</li>
             <li><strong>Contenido del Usuario y Multimedia:</strong> Fotografías de artículos, imágenes de publicaciones, descripciones de garajes, mensajes del chat integrado y reportes de moderación.</li>
             <li><strong>Permisos de Dispositivo:</strong> Acceso a la cámara y galería para tomar o subir fotografías de los productos puestos a la venta.</li>
+            <li><strong>Información de Suscripción y Facturación:</strong> Estado de tu suscripción Premium ($4.99 USD/mes), fechas de renovación o cancelación e identificadores de transacción proporcionados por Stripe. Nabor Market no recopila ni almacena los números completos de tus tarjetas bancarias.</li>
         </ul>
 
         <h2>2. Uso de la Información</h2>
         <p>Utilizamos la información recopilada para:</p>
         <ul>
             <li>Operar la plataforma y conectar compradores y vendedores locales.</li>
-            <li>Procesar transacciones de forma segura cuando corresponda.</li>
-            <li>Enviar notificaciones push sobre actualizaciones de chat, publicaciones cercanas y vencimientos.</li>
+            <li>Gestionar y procesar de forma segura tu suscripción Premium y pagos recurrentes cuando corresponda.</li>
+            <li>Enviar notificaciones push sobre actualizaciones de chat, publicaciones cercanas y vencimientos de publicaciones o suscripción.</li>
             <li>Analizar imágenes y texto mediante herramientas de Inteligencia Artificial para prevenir la venta de artículos prohibidos (armas, drogas, nicotina, etc.) y garantizar la seguridad de la comunidad.</li>
         </ul>
 
         <h2>3. Servicios de Terceros y Compartición de Datos</h2>
-        <p>No vendemos ni alquilamos tus datos personales. Compartimos información con los siguientes proveedores de servicios de confianza necesarios para el funcionamiento de la aplicación:</p>
+        <p>No vendemos ni alquilamos tus datos personales. Compartimos únicamente la información necesaria con los siguientes proveedores de servicios de confianza para el funcionamiento de la aplicación:</p>
         <ul>
             <li><strong>Supabase y Firebase (Google Cloud):</strong> Para autenticación, base de datos en la nube y envío de notificaciones push.</li>
-            <li><strong>Stripe:</strong> Para el procesamiento seguro de pagos (Nabor Market no almacena datos de tarjetas bancarias).</li>
-            <li><strong>Servicios de Visión por Computadora e IA:</strong> Para la detección automática de contenido prohibido en las imágenes publicadas.</li>
+            <li><strong>Stripe:</strong> Para el procesamiento seguro de pagos y gestión de suscripciones (Nabor Market no almacena datos de tarjetas bancarias).</li>
+            <li><strong>Servicios de Visión por Computadora e IA:</strong> Para la detección automática de contenido prohibido en las imágenes y textos publicados.</li>
         </ul>
 
         <h2>4. Eliminación de Cuenta y Retención de Datos</h2>
-        <p>Tienes derecho a acceder, corregir o solicitar la eliminación de tu información personal en cualquier momento.</p>
+        <p>Tienes derecho a acceder, corregir o solicitar la eliminación de tu información personal en cualquier momento:</p>
         <ul>
-            <li><strong>Desde la aplicación:</strong> Puedes solicitar la eliminación de tu cuenta en la sección de <em>Configuración de Perfil > Eliminar cuenta</em>.</li>
-            <li><strong>Solicitud por Correo:</strong> Puedes enviar una solicitud formal de eliminación de datos a <strong>support@nabor-market.com</strong>. Eliminaremos tu perfil, historial de publicaciones y datos personales asociados en un plazo máximo de 30 días.</li>
+            <li><strong>Desde la aplicación:</strong> Puedes solicitar la eliminación de tu cuenta en la sección de <em>Configuración de Perfil &gt; Eliminar cuenta</em>.</li>
+            <li><strong>Solicitud por Correo:</strong> Puedes enviar una solicitud formal de eliminación de datos a <a href="mailto:support@nabor-market.com?subject=Solicitud%20de%20Eliminacion%20de%20Datos%20-%20Nabor">support@nabor-market.com</a>. Eliminaremos tu perfil, historial de publicaciones y datos personales asociados en un plazo máximo de 30 días (conservando únicamente los registros mínimos de facturación o seguridad que sean exigidos por ley o necesarios para resolver contracargos).</li>
         </ul>
 
         <h2>5. Protección de Menores</h2>
-        <p>Nabor Market está destinada exclusivamente a usuarios mayores de 18 años (o mayores de 13 años con consentimiento paterno, según la legislación local). No recopilamos a sabiendas información de niños menores de 13 años.</p>
+        <p>Nabor Market está destinada exclusivamente a usuarios mayores de 18 años (o mayores de 13 años con consentimiento paterno o de tutor legal, según la legislación local). No recopilamos a sabiendas información personal de niños menores de 13 años. Si detectamos que un menor de 13 años ha proporcionado datos sin autorización válida, eliminaremos dicha información de inmediato.</p>
 
         <h2>6. Almacenamiento y Seguridad</h2>
         <p>Implementamos estrictos protocolos de seguridad, cifrado en tránsito (HTTPS/SSL) y medidas técnicas para proteger tus datos personales contra acceso no autorizado, alteración o divulgación.</p>
 
         <h2>7. Contacto</h2>
-        <p>
-            Si tienes dudas o consultas sobre esta Política de Privacidad, puedes escribirnos a: <br>
-            <strong>Contacto de Soporte:</strong> 
-            <a href="mailto:support@nabor-market.com?subject=Consulta%20Politica%20de%20Privacidad%20-%20Nabor" style="color: #2E7D32; font-weight: bold; text-decoration: underline;">
-    support@nabor-market.com
-</a>
-            <br>
-            <strong>Empresa Matriz:</strong> ApexByte (<a href="https://apexbyte.company" target="_blank">https://apexbyte.company</a>)
-        </p>
+        <p>Si tienes dudas o consultas sobre esta Política de Privacidad, puedes escribirnos a:</p>
+        <div class="contact-box">
+            <p><strong>Contacto de Soporte:</strong> <a href="mailto:support@nabor-market.com?subject=Consulta%20Politica%20de%20Privacidad%20-%20Nabor">support@nabor-market.com</a></p>
+            <p><strong>Contacto Legal:</strong> <a href="mailto:legal@nabor-market.com?subject=Consulta%20Legal%20-%20Nabor">legal@nabor-market.com</a></p>
+            <p><strong>Empresa Matriz:</strong> <a href="https://apexbyte.company" target="_blank" rel="noopener">ApexByte</a></p>
+        </div>
 
         <div class="footer">
-            <p>&copy; 2026 ApexByte / Nabor Market. Todos los derechos reservados. | <a href="terms.html">Términos y Condiciones</a></p>
+            © 2026 ApexByte / Nabor Market. Todos los derechos reservados. | <a href="terms.html">Términos y Condiciones</a>
         </div>
     </div>
+
 </body>
 </html>
